@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "repository": "Ray25010/Frame-Cull-AI",
-  "capturedAt": "2026-12-04T01:09:31.358Z",
-  "date": "2026-12-04",
-  "previousDate": "2026-12-02",
+  "capturedAt": "2026-12-05T07:57:08.718Z",
+  "date": "2026-12-05",
+  "previousDate": "2026-12-04",
   "totals": {
     "releaseCount": 4,
     "assetCount": 19,
     "currentDownloads": 130,
-    "downloadIncrease": 1
+    "downloadIncrease": 0
   },
   "releases": [
     {
@@ -198,7 +198,7 @@
           "name": "FrameCull-Pro-Windows-x64-FrameCull.AI.Pro_0.1.6_x64_en-US.msi",
           "sizeBytes": 337457768,
           "downloadCount": 4,
-          "downloadDelta": 1,
+          "downloadDelta": 0,
           "trackingState": "existing",
           "previousAssetId": null,
           "updatedAt": "2026-08-19T05:10:11Z",
