@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "repository": "Ray25010/Frame-Cull-AI",
-  "capturedAt": "2026-12-06T07:43:24.950Z",
-  "date": "2026-12-06",
-  "previousDate": "2026-12-05",
+  "capturedAt": "2026-12-07T08:26:11.858Z",
+  "date": "2026-12-07",
+  "previousDate": "2026-12-06",
   "totals": {
     "releaseCount": 4,
     "assetCount": 19,
     "currentDownloads": 134,
-    "downloadIncrease": 4
+    "downloadIncrease": 0
   },
   "releases": [
     {
@@ -90,7 +90,7 @@
           "name": "FrameCull-Flash-Windows-x64-FrameCull.AI.Flash_0.1.6_x64-setup.exe",
           "sizeBytes": 67592433,
           "downloadCount": 23,
-          "downloadDelta": 1,
+          "downloadDelta": 0,
           "trackingState": "existing",
           "previousAssetId": null,
           "updatedAt": "2026-08-19T04:57:30Z",
@@ -209,7 +209,7 @@
           "name": "FrameCull-Pro-Windows-x64-FrameCull.AI.Pro_0.1.6_x64-setup.exe",
           "sizeBytes": 143369261,
           "downloadCount": 45,
-          "downloadDelta": 1,
+          "downloadDelta": 0,
           "trackingState": "existing",
           "previousAssetId": null,
           "updatedAt": "2026-08-19T05:10:05Z",
@@ -230,7 +230,7 @@
           "name": "FrameCull.AI.Flash_0.1.6-beta.2_x64-setup.exe",
           "sizeBytes": 69454678,
           "downloadCount": 12,
-          "downloadDelta": 1,
+          "downloadDelta": 0,
           "trackingState": "existing",
           "previousAssetId": null,
           "updatedAt": "2026-07-09T19:00:03Z",
@@ -241,7 +241,7 @@
           "name": "FrameCull.AI.Pro_0.1.6-beta.2_x64-setup.exe",
           "sizeBytes": 147200046,
           "downloadCount": 9,
-          "downloadDelta": 1,
+          "downloadDelta": 0,
           "trackingState": "existing",
           "previousAssetId": null,
           "updatedAt": "2026-07-09T19:01:46Z",
