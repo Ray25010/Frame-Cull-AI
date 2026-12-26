@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "repository": "Ray25010/Frame-Cull-AI",
-  "capturedAt": "2026-12-25T06:17:40.229Z",
-  "date": "2026-12-25",
-  "previousDate": "2026-12-24",
+  "capturedAt": "2026-12-26T06:05:23.673Z",
+  "date": "2026-12-26",
+  "previousDate": "2026-12-25",
   "totals": {
     "releaseCount": 4,
     "assetCount": 19,
-    "currentDownloads": 153,
+    "currentDownloads": 154,
     "downloadIncrease": 1
   },
   "releases": [
@@ -68,7 +68,7 @@
           "name": "FrameCull-Flash-Windows-x64-FrameCull-Flash-Windows-x64-SHA256SUMS.txt",
           "sizeBytes": 212,
           "downloadCount": 1,
-          "downloadDelta": 1,
+          "downloadDelta": 0,
           "trackingState": "existing",
           "previousAssetId": null,
           "updatedAt": "2026-08-19T04:57:28Z",
@@ -229,8 +229,8 @@
           "id": 471646134,
           "name": "FrameCull.AI.Flash_0.1.6-beta.2_x64-setup.exe",
           "sizeBytes": 69454678,
-          "downloadCount": 12,
-          "downloadDelta": 0,
+          "downloadCount": 13,
+          "downloadDelta": 1,
           "trackingState": "existing",
           "previousAssetId": null,
           "updatedAt": "2026-07-09T19:00:03Z",
